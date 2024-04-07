@@ -94,9 +94,11 @@ The citizen identity used in the examples was https://id.inrupt.com/guddii.
 ![](./images/31.png)
 
 </details>
+
 (Save submission data to inbox)<br>
 (Save submission data from inbox to main data)<br>
 (Autofill submission data without a session)
+
 <details>
 
 <summary>Autofill from reference without a session</summary>
